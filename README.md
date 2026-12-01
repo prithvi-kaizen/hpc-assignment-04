@@ -1,16 +1,16 @@
 # HPC Assignment 4
 
-This is the team’s snapshot of the verified CUDA and OpenMP experiments on the Mahindra University DGX, updated December 1, 2026.
+These are the verified CUDA and OpenMP benchmark results from the Mahindra University DGX, completed December 1, 2026.
 
 ## Benchmark status
 
-| Workload | Available now | Verified parallel runs |
+| Workload | Completed experiments | Verified parallel runs |
 | --- | --- | ---: |
 | Dot product, one billion elements per vector | Sequential runs, CUDA launch sweep, CPU/GPU split sweep, and launch sweep at the selected split | 335 / 335 |
 | Matrix power A⁷, 4096 × 4096 | Sequential runs, CUDA launch sweep, CPU/GPU split sweep, and launch sweep at the selected split | 335 / 335 |
-| Matrix power A⁷, 8192 × 8192 | Sequential runs, CUDA launch sweep, and CPU/GPU split sweep. The launch sweep at the selected split is in progress. | 195 / 335 published |
+| Matrix power A⁷, 8192 × 8192 | Sequential runs, CUDA launch sweep, CPU/GPU split sweep, and launch sweep at the selected split | 335 / 335 |
 
-Each published configuration contains five runs. The dot-product result is **120** on the sequential, CUDA, and OpenMP/CUDA paths. Matrix results were compared element by element with the sequential reference. The final independent full-size reference audit is queued after the last benchmark.
+Each configuration contains five runs. The dot-product result is **120** on the sequential, CUDA, and OpenMP/CUDA paths. All **1,005** parallel runs matched their sequential references. The independent audit reproduced the dot product and every entry of both full-size matrices.
 
 ## Results for the report
 
@@ -28,5 +28,6 @@ The handout gives a dot-product length of 10¹⁸. Two 32-bit vectors at that le
 
 - [Source and Slurm runners](source), including the CUDA and OpenMP implementations, sequential references, smoke tests, and validation script.
 - [Raw timings and averages](results). Each `*_runs.csv` stores the individual timings and verification flags. The `.dat` tables store the five-run averages and speedups.
-- [GNUplot figures](plots). This snapshot includes 19 plots, covering every completed sweep.
+- [GNUplot figures](plots). All 21 plots cover the CUDA launch sweeps and OpenMP/CUDA experiments.
+- [Benchmark report](REPORT.md) and [independent reference audit](results/reference-verification.txt).
 - [Build and run instructions](REPRODUCE.md).

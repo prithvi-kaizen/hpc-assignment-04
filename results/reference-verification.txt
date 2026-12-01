@@ -1,0 +1,13 @@
+Verified dot product over 1000000000 regenerated pairs: 120
+A^2 absolute partial-sum bound 4096
+A^2 maximum absolute row sum 145973; worst later int64 partial sum bounded by 3110409723282317
+A^3 absolute partial-sum bound 954368
+A^4 absolute partial-sum bound 222367744
+A^7 absolute partial-sum bound 30687847424000
+Verified all 16777216 matrix entries for n=4096
+A^2 absolute partial-sum bound 8192
+A^2 maximum absolute row sum 407261; worst later int64 partial sum bounded by 67548929360520581
+A^3 absolute partial-sum bound 2711552
+A^4 absolute partial-sum bound 897523712
+A^7 absolute partial-sum bound 409065995501568
+Verified all 67108864 matrix entries for n=8192
