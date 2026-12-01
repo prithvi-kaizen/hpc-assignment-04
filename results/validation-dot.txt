@@ -1,0 +1,1 @@
+dot: 5 sequential runs, 140 GPU runs, 55 split runs, 140 hybrid grid runs. All 335 parallel runs verified. Fastest measured split at 256 threads and 64 blocks: 50% CPU.

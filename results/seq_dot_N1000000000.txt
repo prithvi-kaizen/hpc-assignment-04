@@ -1,0 +1,8 @@
+# sequential dot product, N=1000000000
+# run time_ms
+1 943.025
+2 2486.485
+3 3080.114
+4 1331.447
+5 454.741
+# avg_ms 1659.162 result 120
